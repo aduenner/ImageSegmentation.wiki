@@ -10,6 +10,9 @@ We seek to identify four regions in our dataset consisting of slices of biologic
 ![A well classified sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/labeled_categories.png)
 
 
-## A poorly-classified image:
+## A poorly-segmented image:
 
-![A poorly-classified sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/BadExamples4.png)
+![A poorly-segmented sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/BadExamples4.png)
+
+## An unsegmented sample:
+![Unsgemented sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/sem004.png)
