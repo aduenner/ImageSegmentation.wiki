@@ -7,7 +7,7 @@ We seek to identify four regions in our dataset consisting of slices of biologic
  - **Basement** (*orange*) Region where features are oriented perpendicular to the longest axis of the nucleii. Border of basement region is characterized by a faint white trail
 
 ## A well-classified image:
-![A well classified sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/labeled_categories.png)
+![A well classified sample](https://github.com/aduenner/ImageSegmentation/blob/master/Training/GroundtTruth4.png)
 
 
 ## A poorly-segmented image:
